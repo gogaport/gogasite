@@ -173,6 +173,24 @@
     place-items: center;
     flex-shrink: 0;
   }
+  .gogapdf-banner {
+    grid-column: 1 / -1;
+    border-color: rgba(59, 130, 246, 0.26);
+    background: linear-gradient(90deg, rgba(37, 99, 235, 0.16), var(--card) 60%);
+  }
+  .gogapdf-banner:hover {
+    border-color: rgba(96, 165, 250, 0.5);
+  }
+  .gogapdf-badge {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    background: rgba(37, 99, 235, 0.16);
+    border: 1px solid rgba(59, 130, 246, 0.36);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
 
   /* 2-Column Main Grid */
   .main-grid {
@@ -442,6 +460,30 @@
         Играть ↗
       </a>
     </aside>
+
+    <aside class="osu-banner gogapdf-banner">
+      <div class="osu-banner-main">
+        <div class="gogapdf-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="10 10 46 46" fill="none">
+            <path d="M20 14h16l10 10v26a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4Z" fill="#fff" fill-opacity="0.96"/>
+            <path d="M36 14v10h10" fill="#DBEAFE"/>
+            <path d="M36 14l10 10H36V14Z" fill="#93C5FD"/>
+            <rect x="22" y="30" width="18" height="3.2" rx="1.6" fill="#2563EB"/>
+            <rect x="22" y="37" width="13" height="3.2" rx="1.6" fill="#60A5FA"/>
+            <path d="M40.5 41.5l6.8-6.8a1.8 1.8 0 0 1 2.55 2.55l-6.8 6.8-3.6 1.05 1.05-3.6Z" fill="#1D4ED8" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="osu-banner-text">
+          <div class="osu-banner-title">gogaPDF · редактор PDF в браузере</div>
+          <div class="osu-banner-desc">
+            Бесплатное редактирование текста в PDF и сканах (OCR), подписи и замазка — полностью локально, без отправки файлов на сервер.
+          </div>
+        </div>
+      </div>
+      <a class="btn osu-banner-btn" href="https://pdf.gogaportwine.online/">
+        Открыть ↗
+      </a>
+    </aside>
   </div>
 
   <!-- 2-Column Main Content -->
@@ -662,8 +704,10 @@
   <!-- Footer -->
   <footer>
     <span>gogaportwine.online</span>
-    <span style="display: flex; gap: 10px;">
+    <span style="display: flex; flex-wrap: wrap; gap: 10px;">
       <a href="https://krillion-ru.online/">Криллион</a>
+      <span>·</span>
+      <a href="https://pdf.gogaportwine.online/">gogaPDF</a>
       <span>·</span>
       <a href="os/">ОС &amp; ISO</a>
       <span>·</span>

@@ -119,6 +119,7 @@
     transition: border-color 140ms var(--ease), background 140ms var(--ease);
   }
   .osu-banner:hover {
+    background: var(--card-hover);
     border-color: var(--border-hover);
   }
   .osu-banner-main {
@@ -134,6 +135,13 @@
     flex-shrink: 0;
     border-radius: 50%;
   }
+  .banner-favicon {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    flex-shrink: 0;
+    display: block;
+  }
   .osu-banner-text {
     min-width: 0;
     display: flex;
@@ -145,6 +153,23 @@
     font-weight: 600;
     color: var(--fg);
   }
+  .banner-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .banner-tag {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--fg-dim);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0 6px;
+    line-height: 1.55;
+  }
   .osu-banner-desc {
     font-size: 12px;
     color: var(--fg-muted);
@@ -155,41 +180,8 @@
     border-radius: 6px;
     flex-shrink: 0;
   }
-  .krillion-banner {
+  .project-banner {
     grid-column: 1 / -1;
-    border-color: rgba(77, 227, 255, 0.24);
-    background: linear-gradient(90deg, rgba(16, 29, 51, 0.7), var(--card) 60%);
-  }
-  .krillion-banner:hover {
-    border-color: rgba(77, 227, 255, 0.48);
-  }
-  .krillion-badge {
-    width: 32px;
-    height: 32px;
-    border-radius: 6px;
-    background: rgba(77, 227, 255, 0.12);
-    border: 1px solid rgba(77, 227, 255, 0.32);
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-  }
-  .gogapdf-banner {
-    grid-column: 1 / -1;
-    border-color: rgba(59, 130, 246, 0.26);
-    background: linear-gradient(90deg, rgba(37, 99, 235, 0.16), var(--card) 60%);
-  }
-  .gogapdf-banner:hover {
-    border-color: rgba(96, 165, 250, 0.5);
-  }
-  .gogapdf-badge {
-    width: 32px;
-    height: 32px;
-    border-radius: 6px;
-    background: rgba(37, 99, 235, 0.16);
-    border: 1px solid rgba(59, 130, 246, 0.36);
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
   }
 
   /* 2-Column Main Grid */
@@ -435,46 +427,14 @@
       </a>
     </aside>
 
-    <aside class="osu-banner krillion-banner">
+    <aside class="osu-banner project-banner">
       <div class="osu-banner-main">
-        <div class="krillion-badge" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges">
-            <rect x="6" y="3" width="5" height="2" fill="#ff5d8f"/>
-            <rect x="4" y="5" width="7" height="2" fill="#ff5d8f"/>
-            <rect x="3" y="7" width="7" height="2" fill="#ff85a8"/>
-            <rect x="5" y="9" width="6" height="2" fill="#ff5d8f"/>
-            <rect x="9" y="11" width="4" height="2" fill="#d9386b"/>
-            <rect x="4" y="6" width="1" height="1" fill="#09090b"/>
-            <rect x="11" y="4" width="2" height="1" fill="#4de3ff"/>
-            <rect x="12" y="2" width="2" height="1" fill="#4de3ff"/>
-          </svg>
-        </div>
+        <img src="icons/gogapdf.svg" class="banner-favicon" alt="gogaPDF" width="32" height="32" loading="lazy">
         <div class="osu-banner-text">
-          <div class="osu-banner-title">КРИЛЛИОН · ежедневное погружение</div>
-          <div class="osu-banner-desc">
-            Глубоководная викторина на русском: 7 вопросов в день, 235 тем и бесконечный режим — редкие ответы погружают глубже.
+          <div class="banner-title-row">
+            <div class="osu-banner-title">gogaPDF · редактор PDF в браузере</div>
+            <span class="banner-tag">pdf.gogaportwine.online</span>
           </div>
-        </div>
-      </div>
-      <a class="btn osu-banner-btn" href="https://krillion-ru.online/">
-        Играть ↗
-      </a>
-    </aside>
-
-    <aside class="osu-banner gogapdf-banner">
-      <div class="osu-banner-main">
-        <div class="gogapdf-badge" aria-hidden="true">
-          <svg width="20" height="20" viewBox="10 10 46 46" fill="none">
-            <path d="M20 14h16l10 10v26a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4Z" fill="#fff" fill-opacity="0.96"/>
-            <path d="M36 14v10h10" fill="#DBEAFE"/>
-            <path d="M36 14l10 10H36V14Z" fill="#93C5FD"/>
-            <rect x="22" y="30" width="18" height="3.2" rx="1.6" fill="#2563EB"/>
-            <rect x="22" y="37" width="13" height="3.2" rx="1.6" fill="#60A5FA"/>
-            <path d="M40.5 41.5l6.8-6.8a1.8 1.8 0 0 1 2.55 2.55l-6.8 6.8-3.6 1.05 1.05-3.6Z" fill="#1D4ED8" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <div class="osu-banner-text">
-          <div class="osu-banner-title">gogaPDF · редактор PDF в браузере</div>
           <div class="osu-banner-desc">
             Бесплатное редактирование текста в PDF и сканах (OCR), подписи и замазка — полностью локально, без отправки файлов на сервер.
           </div>
@@ -482,6 +442,24 @@
       </div>
       <a class="btn osu-banner-btn" href="https://pdf.gogaportwine.online/">
         Открыть ↗
+      </a>
+    </aside>
+
+    <aside class="osu-banner project-banner">
+      <div class="osu-banner-main">
+        <img src="icons/krillion.svg" class="banner-favicon" alt="КРИЛЛИОН" width="32" height="32" loading="lazy">
+        <div class="osu-banner-text">
+          <div class="banner-title-row">
+            <div class="osu-banner-title">КРИЛЛИОН · ежедневное погружение</div>
+            <span class="banner-tag">krillion-ru.online</span>
+          </div>
+          <div class="osu-banner-desc">
+            Глубоководная викторина на русском: 7 вопросов в день, 235 тем и бесконечный режим — редкие ответы погружают глубже.
+          </div>
+        </div>
+      </div>
+      <a class="btn osu-banner-btn" href="https://krillion-ru.online/">
+        Играть ↗
       </a>
     </aside>
   </div>
@@ -705,9 +683,9 @@
   <footer>
     <span>gogaportwine.online</span>
     <span style="display: flex; flex-wrap: wrap; gap: 10px;">
-      <a href="https://krillion-ru.online/">Криллион</a>
-      <span>·</span>
       <a href="https://pdf.gogaportwine.online/">gogaPDF</a>
+      <span>·</span>
+      <a href="https://krillion-ru.online/">Криллион</a>
       <span>·</span>
       <a href="os/">ОС &amp; ISO</a>
       <span>·</span>
